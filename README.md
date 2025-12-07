@@ -26,6 +26,29 @@ pnpm install
 bun install
 ```
 
+### Setup untuk Push ke NPM
+
+1. Pastikan sudah login di NPM:
+
+```bash
+npm login
+```
+
+2. Tambahkan field `name`, `version`, dan `main` di `package.json`.
+3. Build package jika diperlukan:
+
+```bash
+npm run build
+```
+
+4. Publish package ke NPM:
+
+```bash
+npm publish
+```
+
+> Catatan: Gunakan `npm version patch|minor|major` untuk update versi sebelum push.
+
 ---
 
 ## Build Project
