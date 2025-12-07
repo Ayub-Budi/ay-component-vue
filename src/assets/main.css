@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Pindahkan @source ke BAWAH @import */
+@source "../components";
+@source "../lib";
+
